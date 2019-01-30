@@ -13,3 +13,4 @@ If more than one of these is present, then GHCi will run them all, in the order 
 :def! search return . (":! hoogle --color " ++) 
 :def! doc return . (":! hoogle --info " ++) 
 ```
+[Hoogle in GHCi - Haskell from Scratch](https://www.youtube.com/watch?v=QpDQhGYPqkU&t=15s)
